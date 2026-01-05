@@ -1,2 +1,2 @@
 # program5-demo
-my second repo
+my second repo in git
